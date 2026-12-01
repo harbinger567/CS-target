@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dust2",
+    "name": "Dust II",
+    "nameJa": "ダスト2",
+    "activeDuty": true,
+    "blurb": "Long / Mid / Short の定位置・定角が多い定番マップ。",
+    "areas": ["T Spawn", "Long", "Mid", "Short", "A Site", "B Site", "CT Spawn"]
+  },
+  {
+    "id": "mirage",
+    "name": "Mirage",
+    "nameJa": "ミラージュ",
+    "activeDuty": true,
+    "blurb": "Mid Window・Top Mid・Apps まわりの定点語彙が豊富。",
+    "areas": ["T Spawn", "Palace", "Ramp", "A Site", "Mid", "Window", "Underpass", "B Apps", "B Site", "CT Spawn"]
+  },
+  {
+    "id": "inferno",
+    "name": "Inferno",
+    "nameJa": "インフェルノ",
+    "activeDuty": true,
+    "blurb": "Banana 定線や Apps / Pit の定角度が定番。",
+    "areas": ["T Spawn", "Banana", "Apps", "Balcony", "A Site", "Mid", "Boiler", "Pit", "Arch", "B Site", "CT Spawn"]
+  }
+]

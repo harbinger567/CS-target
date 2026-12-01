@@ -1,0 +1,67 @@
+[
+  {
+    "id": "inf-banana-car",
+    "name": "Banana Car 定位置",
+    "aliases": ["Banana car", "car banana"],
+    "side": "CT",
+    "category": "position",
+    "area": "Banana",
+    "from": "Banana の車付近",
+    "to": "T 側 Banana / logs 方向",
+    "summary": "Banana 制圧・遅延の定位置。グレネードとの組み合わせが定番。",
+    "tags": ["banana", "hold", "delay"],
+    "notes": ""
+  },
+  {
+    "id": "inf-pit-angle",
+    "name": "Pit 定角度",
+    "aliases": ["Pit", "A pit"],
+    "side": "CT",
+    "category": "angle",
+    "area": "Pit",
+    "from": "A Pit 内",
+    "to": "Apps / Balcony / site 入口",
+    "summary": "A hold で Apps 側を見る定角度。リテイク時の定位置としても使われる。",
+    "tags": ["A", "hold", "angle"],
+    "notes": ""
+  },
+  {
+    "id": "inf-apps-balcony",
+    "name": "Apps / Balcony 定位置",
+    "aliases": ["Balcony", "Apartment balcony"],
+    "side": "T",
+    "category": "position",
+    "area": "Apps",
+    "from": "Balcony / Apps 出口付近",
+    "to": "Pit / library / site",
+    "summary": "A 実行の定位置。Pit との角度勝負になりやすい。",
+    "tags": ["A", "entry", "apps"],
+    "notes": ""
+  },
+  {
+    "id": "inf-banana-line",
+    "name": "Banana 定線",
+    "aliases": ["Banana line", "banana control"],
+    "side": "both",
+    "category": "line",
+    "area": "Banana",
+    "from": "Banana 通路全体の主な交戦線",
+    "to": "B site 入口まで続く直線的な押し引き",
+    "summary": "マップを象徴する定線。ユーティリティと peek タイミングの知識がセット。",
+    "tags": ["banana", "B", "control"],
+    "notes": ""
+  },
+  {
+    "id": "inf-banana-smoke",
+    "name": "Banana ディープスモーク例",
+    "aliases": ["Deep banana smoke", "CT smoke banana"],
+    "side": "CT",
+    "category": "util",
+    "area": "Banana",
+    "from": "CT 側からの定投擲",
+    "to": "Banana 深めを塞ぐ着地",
+    "summary": "Banana を遅らせる定番スモークの例示。",
+    "tags": ["smoke", "banana", "util"],
+    "notes": "サンプルデータ。ラインはパッチや練習で要検証。"
+  }
+]

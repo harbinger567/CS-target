@@ -1,0 +1,67 @@
+[
+  {
+    "id": "d2-xbox-long",
+    "name": "Xbox から Long",
+    "aliases": ["Xbox to Long", "Xbox peek"],
+    "side": "T",
+    "category": "position",
+    "area": "Mid",
+    "from": "Xbox の箱上または箱際",
+    "to": "Long doors 方向",
+    "summary": "Mid から Long 情報を取る定位置。早期の AWP / rifle peek で使われやすい。",
+    "tags": ["peek", "AWP", "mid", "info"],
+    "notes": "サンプルデータ。立ち位置の細かいピクセル差はバージョンや練習で要確認。"
+  },
+  {
+    "id": "d2-car-long",
+    "name": "Car 定位置（Long）",
+    "aliases": ["Long car", "CT car"],
+    "side": "CT",
+    "category": "position",
+    "area": "Long",
+    "from": "Long car 付近のカバー",
+    "to": "Long doors / Pit 方向",
+    "summary": "Long 制圧・遅延のための定位置。ドア peeker との角度管理が要点。",
+    "tags": ["hold", "long", "delay"],
+    "notes": ""
+  },
+  {
+    "id": "d2-goose-angle",
+    "name": "Goose 定角度",
+    "aliases": ["Goose", "A site goose"],
+    "side": "CT",
+    "category": "angle",
+    "area": "A Site",
+    "from": "Goose（A site 奥）",
+    "to": "Short / Cat 入口",
+    "summary": "A site リテイクや hold で Short を見る定角度。",
+    "tags": ["hold", "retake", "A"],
+    "notes": ""
+  },
+  {
+    "id": "d2-b-car-line",
+    "name": "B トンネル定線",
+    "aliases": ["B tunnels line", "B doors line"],
+    "side": "both",
+    "category": "line",
+    "area": "B Site",
+    "from": "B トンネル出口付近",
+    "to": "B doors / site 入口の直線",
+    "summary": "B 突入・防衛で交差しやすい定線。スモークやフラッシュとセットで語られることが多い。",
+    "tags": ["b", "entry", "cross"],
+    "notes": ""
+  },
+  {
+    "id": "d2-xbox-smoke",
+    "name": "Xbox スモーク（定グレ例）",
+    "aliases": ["Xbox smoke", "mid to B smoke"],
+    "side": "T",
+    "category": "util",
+    "area": "Mid",
+    "from": "T mid / top mid 付近の定位置から投擲",
+    "to": "Xbox を覆うスモーク着地点",
+    "summary": "Mid 制圧や B split の準備で使われる定番ユーティリティの例示。",
+    "tags": ["smoke", "mid", "util"],
+    "notes": "投擲手順のピクセル指定は公式素材を使わずテキストのみ。実戦前に練習サーバーで確認すること。"
+  }
+]
