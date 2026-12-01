@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mir-window-hold",
+    "name": "Mid Window 定位置",
+    "aliases": ["Window", "Connector window"],
+    "side": "CT",
+    "category": "position",
+    "area": "Window",
+    "from": "Mid Window 内",
+    "to": "Top Mid / Underpass 方向",
+    "summary": "Mid コントロールの要。AWP・rifle 双方で定位置として語られる。",
+    "tags": ["mid", "AWP", "hold"],
+    "notes": ""
+  },
+  {
+    "id": "mir-topmid-angle",
+    "name": "Top Mid 定角度",
+    "aliases": ["Top mid", "T mid angle"],
+    "side": "T",
+    "category": "angle",
+    "area": "Mid",
+    "from": "Top Mid のカバー際",
+    "to": "Window / Connector 方向",
+    "summary": "CT Window との撃ち合いで使う定角度。情報取りと entry の起点。",
+    "tags": ["mid", "peek", "info"],
+    "notes": ""
+  },
+  {
+    "id": "mir-jungle-hold",
+    "name": "Jungle 定位置",
+    "aliases": ["Jungle", "Stairs jungle"],
+    "side": "CT",
+    "category": "position",
+    "area": "A Site",
+    "from": "Jungle / Stairs 付近",
+    "to": "A ramp / Palace 方向",
+    "summary": "A hold・リテイクで定番の立ち位置。チームのクロスファイア前提が多い。",
+    "tags": ["A", "hold", "retake"],
+    "notes": ""
+  },
+  {
+    "id": "mir-apps-line",
+    "name": "Apps 定線",
+    "aliases": ["Apartment line", "B apps"],
+    "side": "both",
+    "category": "line",
+    "area": "B Apps",
+    "from": "Apps 通路",
+    "to": "B site short / bench 方向",
+    "summary": "B 攻撃・防衛で交差しやすい定線。ユーティリティとセットで覚えることが多い。",
+    "tags": ["B", "apps", "entry"],
+    "notes": ""
+  },
+  {
+    "id": "mir-con-smoke",
+    "name": "Connector スモーク例",
+    "aliases": ["Connector smoke", "con smoke"],
+    "side": "T",
+    "category": "util",
+    "area": "Mid",
+    "from": "T 側 Mid の定投擲位置",
+    "to": "Connector 入口を塞ぐ着地",
+    "summary": "A 実行時に CT の回転を遅らせる定番スモークの例示。",
+    "tags": ["smoke", "A", "util"],
+    "notes": "サンプル。実際のラインナップはパッチで変わることがある。"
+  }
+]

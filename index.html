@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CS Map Spots — マップ定点まとめ</title>
+    <meta
+      name="description"
+      content="Counter-Strike 各マップの定位置・定角度・定線をまとめるデモサイト。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=M+PLUS+1:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="wrap">
+      <header class="site-header">
+        <a class="brand" href="./index.html">CS <span>Map Spots</span></a>
+        <p class="nav-note">サンプルデータ・デモ</p>
+      </header>
+
+      <section class="hero">
+        <h1>CS <em>Map Spots</em></h1>
+        <p>
+          各マップの定点（定位置・定角度・定線・定グレ）を一覧できるたたき台。
+          まずは Dust II / Mirage / Inferno のサンプルから。
+        </p>
+      </section>
+
+      <p class="sample-banner">
+        表示中のデータは公開知識ベースのサンプルです。公式レーダーやテクスチャは含みません。
+      </p>
+
+      <section class="map-list" data-map-list aria-label="マップ一覧"></section>
+
+      <footer class="site-footer">
+        著作権のある公式アセットは同梱していません。練習・学習用の参考として使ってください。
+      </footer>
+    </div>
+    <script src="./js/app.js" type="module"></script>
+  </body>
+</html>
